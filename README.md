@@ -1,17 +1,17 @@
 # My First Project
 
-This is a sampl project to learn how GitHub works.
+This is a sample project to learn how GitHub works.
 
 ## Features
 
 - Easy to use
-- Fast and relible
+- Fast and reliable
 - Open source
 
 ## Getting Started
 
-1. Clone the repositry
-2. Install dependancies
+1. Clone the repository
+2. Install dependencies
 3. Run the app
 
 ## Contributing
